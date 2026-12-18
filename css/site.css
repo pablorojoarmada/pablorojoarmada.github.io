@@ -1600,3 +1600,19 @@ body.home-ed .site-footer { padding: 44px var(--gutter) 48px; }
   .hero-ed-photo { margin-top: 20px; width: min(68%, 290px); }
   .hero-ed-actions { margin-top: 22px; }
 }
+
+/* ═══ Logotipo definitivo (gorro rojo + nombre) ═══ */
+.site-brand.brand-icon, .site-brand.brand-logo { display: flex; align-items: center; }
+.site-brand.brand-icon img { display: block; height: 44px; width: auto; }
+.site-brand.brand-logo img { display: block; height: 28px; width: auto; }
+.hero-ed-name.hero-logo { margin: clamp(20px, 3vh, 32px) 0 0; line-height: 0; }
+.hero-ed-name.hero-logo img { display: block; width: 100%; max-width: 640px; height: auto; }
+.footer-seal { display: block; height: 56px; width: auto; margin: 0 auto 16px; opacity: 0.95; }
+.footer-contacts + .footer-seal { margin-top: -8px; }
+@media (max-width: 760px) {
+  .site-brand.brand-icon img { height: 36px; }
+  .site-brand.brand-logo img { height: 22px; }
+  .hero-ed-name.hero-logo { margin-top: 18px; }
+  .hero-ed-name.hero-logo img { max-width: 100%; }
+  .footer-seal { height: 48px; margin-bottom: 14px; }
+}
