@@ -1525,6 +1525,7 @@ body.home-ed .site-footer { padding: 44px var(--gutter) 48px; }
   letter-spacing: -0.005em;
   color: var(--text);
 }
+.sobre-breve-body .sobre-breve-txt + .sobre-breve-txt { margin-top: 0.65em; }
 .sobre-breve .link-arrow {
   grid-column: 2;
   justify-self: start;
