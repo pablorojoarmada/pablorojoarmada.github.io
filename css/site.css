@@ -1617,3 +1617,49 @@ body.home-ed .site-footer { padding: 44px var(--gutter) 48px; }
   .hero-ed-name.hero-logo img { max-width: 100%; }
   .footer-seal { height: 48px; margin-bottom: 14px; }
 }
+
+/* —— Unificación editorial: alineación a la izquierda en todas las páginas —— */
+.page h1,
+.cat-block h2,
+.serv-intro,
+.serv-comun,
+.serv-pasos,
+.serv-comun h2,
+.serv-pasos h2,
+.serv-cierre,
+.serv-text,
+.contacto-intro,
+.lugar,
+.btn-wrap,
+.sel-more {
+  text-align: left;
+}
+.cat-nav {
+  justify-content: flex-start;
+}
+.serv-intro,
+.serv-comun,
+.serv-pasos,
+.serv-cierre,
+.contacto-intro,
+.contacto-lista {
+  margin-left: 0;
+  margin-right: 0;
+}
+.serv-contactos {
+  display: block;
+  margin-left: 0;
+  margin-right: 0;
+}
+.home-contacto {
+  text-align: left;
+  padding-left: max(var(--gutter), calc((100% - var(--max)) / 2));
+  padding-right: max(var(--gutter), calc((100% - var(--max)) / 2));
+}
+.home-contacto-links {
+  justify-content: flex-start;
+}
+@media (max-width: 820px) {
+  .serv-text { text-align: left; }
+  .serv-photo { margin-left: 0; margin-right: 0; }
+}
