@@ -1705,6 +1705,13 @@ body.home-ed .site-footer { padding: 44px var(--gutter) 48px; }
 .home-contacto .btn-wrap {
   text-align: center;
 }
+.home-contacto {
+  padding-top: clamp(64px, 8vw, 108px);
+  padding-bottom: clamp(48px, 6vw, 68px);
+}
+.home-contacto .btn {
+  margin-top: clamp(40px, 5.5vw, 56px);
+}
 .home-contacto-sub {
   margin-left: auto;
   margin-right: auto;
