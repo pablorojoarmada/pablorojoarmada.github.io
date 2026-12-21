@@ -1912,3 +1912,8 @@ body.home-ed .site-footer {
     padding: 0;
   }
 }
+
+/* ═══ Centrar título principal en Servicios ═══ */
+.page-servicios h1 {
+  text-align: center;
+}
