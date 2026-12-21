@@ -1802,3 +1802,87 @@ body,
   font-family: var(--sans);
   font-size: var(--t-micro);
 }
+
+/* ═══ Ritmo vertical y estructura unificada en toda la web ═══ */
+:root {
+  --space-section: clamp(56px, 7vw, 92px);
+  --space-block: clamp(32px, 4.5vw, 56px);
+  --space-inner: 28px;
+}
+
+/* Portada: bandas con aire simétrico e idéntico de arriba abajo */
+.hero-ed {
+  padding: clamp(28px, 4vw, 48px) var(--gutter) var(--space-section);
+}
+.hero-ed-name { margin-top: 0; }
+.hero-ed-sub { margin-top: 14px; }
+.hero-ed-cats { margin-top: 10px; }
+.hero-ed-actions { margin-top: clamp(28px, 4vw, 40px); }
+
+.sobre-breve {
+  padding: var(--space-section) var(--gutter);
+  gap: 24px;
+}
+.sobre-breve .link-arrow { margin-top: 4px; }
+
+.serv-strip {
+  margin-top: 0;
+  padding: var(--space-section) var(--gutter);
+  border-top: 1px solid var(--line);
+}
+.sec-head {
+  padding-bottom: 18px;
+  margin-bottom: var(--space-block);
+}
+
+.home-contacto {
+  margin-top: 0;
+  padding: var(--space-section) max(var(--gutter), calc((100% - var(--max)) / 2));
+}
+.home-contacto-tit { margin: 14px 0 0; }
+.home-contacto .btn { margin-top: clamp(32px, 4vw, 44px); }
+
+.site-footer,
+body.home-ed .site-footer {
+  padding: clamp(40px, 5vw, 56px) var(--gutter);
+}
+
+/* Páginas interiores: mismo ritmo y márgenes coherentes */
+.page,
+.page-wide,
+.page-servicios {
+  padding: clamp(40px, 5vw, 68px) var(--gutter) var(--space-section);
+}
+.page h1,
+.page-wide h1,
+.page-servicios h1 {
+  margin: 0 0 clamp(28px, 4vw, 44px);
+}
+.serv-block,
+.serv-comun,
+.serv-pasos {
+  margin-bottom: var(--space-section);
+}
+.serv-cierre {
+  margin-top: 0;
+}
+.serv-cierre .btn-wrap {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .hero-ed {
+    padding: 24px var(--gutter) var(--space-section);
+  }
+  .hero-ed-name { margin-top: 0; }
+  .hero-ed-sub { margin-top: 12px; }
+  .hero-ed-cats { margin-top: 10px; }
+  .hero-ed-photo { margin-top: 28px; }
+  .hero-ed-actions { margin-top: 28px; }
+  .serv-strip-item,
+  .serv-strip-item:first-child {
+    padding: 22px 0;
+  }
+  .serv-strip-item:first-child { padding-top: 0; }
+  .serv-strip-item:last-child { padding-bottom: 0; }
+}
