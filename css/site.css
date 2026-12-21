@@ -2044,3 +2044,14 @@ body.home-ed .site-footer,
 .site-footer .copy {
   margin: 0;
 }
+
+/* ═══ Sobre mí: subtítulo de apertura coordinado con He colaborado con ═══ */
+.sobre-intro-tit {
+  font-family: var(--font);
+  font-weight: 360;
+  font-size: var(--t-h3);
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  margin: 0 0 18px;
+}
