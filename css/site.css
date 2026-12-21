@@ -1917,3 +1917,23 @@ body.home-ed .site-footer {
 .page-servicios h1 {
   text-align: center;
 }
+
+/* ═══ Unificar párrafos en Servicios y botones sólidos en toda la web ═══ */
+.serv-lead {
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: var(--t-body);
+  line-height: 1.65;
+  letter-spacing: normal;
+  color: var(--text);
+}
+.btn {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
+}
+.btn:hover {
+  background: transparent;
+  color: var(--text);
+  border-color: var(--text);
+}
