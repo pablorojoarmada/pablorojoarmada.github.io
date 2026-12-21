@@ -1971,3 +1971,14 @@ body.home-ed .site-footer {
   font-size: var(--t-body);
   line-height: 1.65;
 }
+
+/* ═══ Centrar bloque de cierre "Qué recibes" en Servicios ═══ */
+.serv-comun {
+  max-width: 34em;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+.serv-comun h2 {
+  text-align: center;
+}
