@@ -1509,8 +1509,8 @@ body.home-ed .site-footer { padding: 44px var(--gutter) 48px; }
   margin: 0 auto;
   padding: clamp(72px, 9vw, 130px) var(--gutter) 0;
   display: grid;
-  grid-template-columns: minmax(0, 0.32fr) minmax(0, 1fr);
-  gap: 20px clamp(32px, 5vw, 88px);
+  grid-template-columns: 1fr;
+  gap: 20px;
   align-items: start;
   border-top: 1px solid var(--line);
 }
@@ -1527,7 +1527,7 @@ body.home-ed .site-footer { padding: 44px var(--gutter) 48px; }
 }
 .sobre-breve-body .sobre-breve-txt + .sobre-breve-txt { margin-top: 0.65em; }
 .sobre-breve .link-arrow {
-  grid-column: 2;
+  grid-column: 1;
   justify-self: start;
   margin-top: 8px;
   color: var(--muted);
