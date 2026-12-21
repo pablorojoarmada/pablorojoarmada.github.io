@@ -1687,3 +1687,16 @@ body.home-ed .site-footer { padding: 44px var(--gutter) 48px; }
   margin-left: auto;
   margin-right: auto;
 }
+
+/* ═══ Centrar bloque final de Contacto en portada ═══ */
+.home-contacto,
+.home-contacto .btn-wrap {
+  text-align: center;
+}
+.home-contacto-sub {
+  margin-left: auto;
+  margin-right: auto;
+}
+.home-contacto-links {
+  justify-content: center;
+}
