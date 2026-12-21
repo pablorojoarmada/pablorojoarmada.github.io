@@ -2180,3 +2180,7 @@ html, body, body.home-ed {
 .lightbox button {
   color: #F6F3ED;
 }
+
+.home-contacto-tit { margin: 0; }
+.home-contacto .btn-wrap { margin: clamp(26px, 3.5vw, 36px) 0 0; }
+.home-contacto .btn { margin-top: 0; }
