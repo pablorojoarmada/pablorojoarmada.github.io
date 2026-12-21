@@ -1635,7 +1635,7 @@ body.home-ed .site-footer { padding: 44px var(--gutter) 48px; }
   text-align: left;
 }
 .cat-nav {
-  justify-content: flex-start;
+  justify-content: center;
 }
 .serv-intro,
 .serv-comun,
