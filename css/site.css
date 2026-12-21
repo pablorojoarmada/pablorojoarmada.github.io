@@ -398,7 +398,6 @@ body.home .footer-contacts {
 .gallery img[src*="22_abside_romanico"] { object-position: center 45%; }
 .gallery img[src*="24_bosque_paseantes"] { object-position: center 68%; }
 .gallery img[src*="32_baile_fiesta"] { object-position: center 52%; }
-.gallery img[src*="33_espiral_mar"] { object-position: center 40%; }
 
 .contacto-lista {
   list-style: none;
