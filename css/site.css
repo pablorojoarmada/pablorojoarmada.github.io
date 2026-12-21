@@ -2055,3 +2055,128 @@ body.home-ed .site-footer,
   color: var(--text);
   margin: 0 0 18px;
 }
+
+/* ═══ Paleta luminosa: Papel de galería cálido (toda la web) ═══ */
+:root {
+  --bg: #F6F3ED;
+  --surface: #ECE7DE;
+  --surface-2: #E4DED3;
+  --text: #161514;
+  --muted: #5E5A54;
+  --line: rgba(22, 21, 20, 0.12);
+  --line-strong: rgba(22, 21, 20, 0.28);
+}
+
+html, body, body.home-ed {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.site-header {
+  background: rgba(246, 243, 237, 0.92);
+  border-bottom: 1px solid var(--line);
+}
+.nav a {
+  color: var(--muted);
+}
+.nav a:hover,
+.nav a:focus-visible,
+.nav a[aria-current="page"] {
+  color: var(--text);
+}
+.menu-toggle span,
+.menu-toggle span::before,
+.menu-toggle span::after {
+  background: var(--text);
+}
+@media (max-width: 760px) {
+  .nav {
+    background: rgba(246, 243, 237, 0.98);
+    border-bottom: 1px solid var(--line);
+  }
+}
+
+.hero-ed-name,
+.sec-title,
+.serv-strip-item h3,
+.home-contacto-tit,
+.sobre-breve-txt,
+.link-arrow,
+.page h1,
+.page-wide h1,
+.page-servicios h1,
+.cat-block h2,
+.serv-text h2,
+.serv-comun h2,
+.sobre-intro-tit,
+.sobre-colab h2,
+.sobre-colab a,
+.contacto-lista a {
+  color: var(--text);
+}
+
+.hero-ed-sub,
+.hero-ed-cats,
+.serv-strip-item p,
+.eyebrow,
+.copy,
+.site-footer .copy,
+.cat-nav a,
+.contacto-intro {
+  color: var(--muted);
+}
+.cat-nav a:hover,
+.cat-nav a:focus-visible {
+  color: var(--text);
+}
+
+.btn {
+  background: #161514;
+  color: #F6F3ED;
+  border: 1px solid #161514;
+}
+.btn:hover,
+.btn:focus-visible {
+  background: #2D2B28;
+  color: #F6F3ED;
+  border-color: #2D2B28;
+  opacity: 1;
+}
+
+.home-contacto {
+  background: var(--surface);
+}
+
+.gallery a,
+.serv-photo,
+.hero-ed-frame {
+  background: var(--surface);
+}
+
+.sobre-colab a {
+  text-decoration-color: var(--line-strong);
+}
+.sobre-colab a:hover,
+.sobre-colab a:focus {
+  text-decoration-color: var(--text);
+}
+
+/* Iconos sociales y de contacto en tinta oscura sobre papel claro */
+.footer-contacts img,
+.contacto-lista img {
+  filter: brightness(0) saturate(100%);
+  opacity: 0.82;
+}
+.footer-contacts a:hover img,
+.contacto-lista a:hover {
+  opacity: 1;
+}
+
+/* Lightbox a pantalla completa: fondo oscuro de sala para ver la foto sin reflejos */
+.lightbox {
+  background: rgba(14, 14, 14, 0.96);
+  color: #F6F3ED;
+}
+.lightbox button {
+  color: #F6F3ED;
+}
