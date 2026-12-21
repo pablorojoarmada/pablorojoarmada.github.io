@@ -845,6 +845,7 @@ body.home-hero .copy { font-size: max(11px, calc(var(--sh) * 0.0135)); letter-sp
 .serv-intro p:last-child { margin-bottom: 0; }
 
 .serv-block {
+  scroll-margin-top: 96px;
   display: grid;
   grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
   gap: 48px 64px;
