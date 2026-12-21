@@ -1999,3 +1999,20 @@ body.home-ed .site-footer {
   padding: 0;
   text-align: left;
 }
+
+/* ═══ Sobre mí: colaboraciones sin guiones, separadas por aire limpio ═══ */
+.sobre-colab ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.sobre-colab li {
+  padding-left: 0;
+  margin: 0 0 14px;
+}
+.sobre-colab li:last-child {
+  margin-bottom: 0;
+}
+.sobre-colab li::before {
+  content: none;
+}
