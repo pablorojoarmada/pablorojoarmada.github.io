@@ -1937,3 +1937,37 @@ body.home-ed .site-footer {
   color: var(--text);
   border-color: var(--text);
 }
+
+/* ═══ Auditoría integral: coherencia total en las 5 páginas ═══ */
+.page h1,
+.page-wide h1,
+.page-servicios h1 {
+  text-align: center;
+}
+.sobre-colab {
+  margin-top: clamp(28px, 4vw, 40px);
+}
+.sobre-colab h2 {
+  font-family: var(--font);
+  font-weight: 360;
+  font-size: var(--t-h3);
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  color: var(--text);
+  margin: 0 0 16px;
+}
+.sobre-colab ul,
+.sobre-colab li {
+  font-family: var(--sans);
+  font-size: var(--t-body);
+  line-height: 1.65;
+  color: var(--text);
+}
+.contacto-intro,
+.contacto-lista li,
+.contacto-lista a {
+  font-family: var(--sans);
+  font-size: var(--t-body);
+  line-height: 1.65;
+}
