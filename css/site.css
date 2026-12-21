@@ -1663,3 +1663,16 @@ body.home-ed .site-footer { padding: 44px var(--gutter) 48px; }
   .serv-text { text-align: left; }
   .serv-photo { margin-left: 0; margin-right: 0; }
 }
+
+/* ═══ Centrar subtítulo y categorías bajo el logotipo de portada ═══ */
+.hero-ed-sub,
+.hero-ed-cats {
+  text-align: center;
+  max-width: 640px;
+}
+@media (max-width: 760px) {
+  .hero-ed-sub,
+  .hero-ed-cats {
+    max-width: none;
+  }
+}
