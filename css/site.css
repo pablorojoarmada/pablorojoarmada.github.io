@@ -1679,3 +1679,11 @@ body.home-ed .site-footer { padding: 44px var(--gutter) 48px; }
     justify-content: center;
   }
 }
+
+/* ═══ Centrar botón Escríbeme al final de Servicios ═══ */
+.serv-cierre,
+.serv-cierre .btn-wrap {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
