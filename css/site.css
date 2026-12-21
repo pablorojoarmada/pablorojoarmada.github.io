@@ -1675,4 +1675,7 @@ body.home-ed .site-footer { padding: 44px var(--gutter) 48px; }
   .hero-ed-cats {
     max-width: none;
   }
+  .hero-ed-actions {
+    justify-content: center;
+  }
 }
