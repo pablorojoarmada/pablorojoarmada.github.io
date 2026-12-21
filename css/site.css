@@ -1886,3 +1886,29 @@ body.home-ed .site-footer {
   .serv-strip-item:first-child { padding-top: 0; }
   .serv-strip-item:last-child { padding-bottom: 0; }
 }
+
+/* ═══ Servicios en portada: sin líneas internas, solo aire ═══ */
+.serv-strip .sec-head {
+  border-bottom: 0;
+  padding-bottom: 0;
+  margin-bottom: clamp(28px, 4vw, 44px);
+}
+.serv-strip-grid {
+  gap: clamp(24px, 4vw, 48px);
+}
+.serv-strip-item,
+.serv-strip-item:first-child {
+  border: 0;
+  padding: 0;
+}
+@media (max-width: 760px) {
+  .serv-strip-grid {
+    gap: 28px;
+  }
+  .serv-strip-item,
+  .serv-strip-item:first-child,
+  .serv-strip-item:last-child {
+    border: 0;
+    padding: 0;
+  }
+}
