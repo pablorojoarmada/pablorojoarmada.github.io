@@ -2016,3 +2016,31 @@ body.home-ed .site-footer {
 .sobre-colab li::before {
   content: none;
 }
+
+/* ═══ Pie de página unificado, centrado y con aire en todas las páginas ═══ */
+.site-footer,
+body.home-ed .site-footer,
+.site-footer.footer-copy-only {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: clamp(44px, 5.5vw, 60px) var(--gutter);
+}
+.footer-contacts {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 24px;
+}
+.footer-contacts + .footer-seal {
+  margin-top: 0;
+}
+.footer-seal {
+  margin: 0 auto 16px;
+}
+.site-footer .copy {
+  margin: 0;
+}
