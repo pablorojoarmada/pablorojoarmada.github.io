@@ -1483,7 +1483,7 @@ body.home-ed .site-footer { padding: 44px var(--gutter) 48px; }
   object-fit: cover;
   object-position: center center;
   opacity: 0;
-  transition: opacity 1.4s ease-in-out;
+  transition: opacity 0.9s ease-in-out;
 }
 .hero-slides .hero-slide.is-active { opacity: 1; }
 .hero-count {

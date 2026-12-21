@@ -12,5 +12,5 @@
     i = (i + 1) % slides.length;
     slides[i].classList.add("is-active");
   }
-  setInterval(next, 4500);
+  setInterval(next, 3000);
 })();
