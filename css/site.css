@@ -2199,3 +2199,7 @@ html, body { color-scheme: light only; background-color: #F6F3ED; }
 .site-brand.brand-solo .brand-mark { height: 30px; width: auto; opacity: 1; transition: opacity .25s ease; }
 .site-brand.brand-solo:hover .brand-mark, .site-brand.brand-solo:focus-visible .brand-mark { opacity: .7; }
 @media (max-width: 640px) { .site-brand.brand-solo .brand-mark { height: 26px; } }
+/* Alineacion fija: marca a la izquierda en cabecera, sello centrado en pie */
+.site-header, body.home .site-header { justify-content: space-between; align-items: center; }
+.site-header .site-brand.brand-solo { margin-right: auto; justify-content: flex-start; }
+.site-footer .footer-seal { align-self: center; margin-left: auto; margin-right: auto; }
