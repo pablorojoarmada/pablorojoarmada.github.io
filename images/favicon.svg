@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="83.5 95 833 833" width="833" height="833">
-<rect x="83.5" y="95" width="833" height="833" fill="#FFFFFF"/>
-<!-- Calm vermilion sunset over right deck -->
-  <path d="M 498 466 A 136 136 0 0 1 770 466 Z" fill="#BC3A2C"/>
-  <!-- Shutter-release cap optically centered above viewfinder window (cx=313) -->
-  <rect x="271" y="387" width="84" height="24" rx="5" fill="#141413"/>
-  <!-- Stepped camera contour (open bottom, no base bar) -->
-  <path d="M 196 672 L 196 472 C 196 460, 206 450, 218 450 L 398 450 L 448 518 L 782 518 C 794 518, 804 528, 804 540 L 804 672"
-        fill="none" stroke="#141413" stroke-width="42" stroke-linecap="square" stroke-linejoin="miter"/>
-  <!-- Rangefinder optical viewfinder window inside raised left shoulder (cx=313) -->
-  <rect x="264" y="514" width="98" height="58" rx="9" fill="#141413"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="85 95 830 830" width="830" height="830">
+  <defs>
+    <clipPath id="monHalo">
+      <path d="M 410 260 L 850 260 L 850 472 L 482 472 L 430 399 L 410 399 Z"/>
+    </clipPath>
+  </defs>
+  <rect x="85" y="95" width="830" height="830" fill="#FFFFFF"/>
+  <circle cx="604" cy="516" r="184" fill="#BC3A2C" clip-path="url(#monHalo)"/>
+  <rect x="245" y="368" width="122" height="38" rx="7" fill="#141413"/>
+  <path d="M 200 668 L 200 466 C 200 455, 209 446, 220 446 L 402 446 L 456 522 L 780 522 C 791 522, 800 531, 800 542 L 800 668"
+        fill="none" stroke="#141413" stroke-width="40" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="258" y="508" width="96" height="72" rx="8" fill="#141413"/>
 </svg>
