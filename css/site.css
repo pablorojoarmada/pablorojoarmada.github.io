@@ -2187,3 +2187,9 @@ html, body, body.home-ed {
 
 :root { color-scheme: light only; }
 html, body { color-scheme: light only; background-color: #F6F3ED; }
+
+/* Logo 61-V */
+.site-brand { display: flex; align-items: center; gap: 10px; }
+.site-brand .brand-mark { display: block; height: 24px; width: auto; flex: none; }
+.site-footer .footer-seal { display: block; height: 22px; width: auto; margin: 0 auto 18px; opacity: .72; }
+@media (max-width: 640px) { .site-brand .brand-mark { height: 22px; } .site-brand { gap: 8px; } }
