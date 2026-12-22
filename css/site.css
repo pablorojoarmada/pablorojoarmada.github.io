@@ -2193,3 +2193,9 @@ html, body { color-scheme: light only; background-color: #F6F3ED; }
 .site-brand .brand-mark { display: block; height: 24px; width: auto; flex: none; }
 .site-footer .footer-seal { display: block; height: 22px; width: auto; margin: 0 auto 18px; opacity: .72; }
 @media (max-width: 640px) { .site-brand .brand-mark { height: 22px; } .site-brand { gap: 8px; } }
+
+/* Cabecera solo con marca 61-IX */
+.site-brand.brand-solo { display: flex; align-items: center; align-self: center; line-height: 0; }
+.site-brand.brand-solo .brand-mark { height: 30px; width: auto; opacity: 1; transition: opacity .25s ease; }
+.site-brand.brand-solo:hover .brand-mark, .site-brand.brand-solo:focus-visible .brand-mark { opacity: .7; }
+@media (max-width: 640px) { .site-brand.brand-solo .brand-mark { height: 26px; } }
