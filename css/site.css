@@ -14,7 +14,7 @@
 }
 
 :root {
-  --bg: #0E0E0E;
+  --bg: #F6F3ED;
   --text: #EDE6D6;
   --muted: #B4AEA6;
   --header-h: 72px;
@@ -1027,7 +1027,7 @@ body.home-hero .copy { font-size: max(11px, calc(var(--sh) * 0.0135)); letter-sp
 }
 
 :root {
-  --bg: #0A0A0A;
+  --bg: #F6F3ED;
   --surface: #111111;
   --surface-2: #141414;
   --text: #F2ECE1;
@@ -2184,3 +2184,6 @@ html, body, body.home-ed {
 .home-contacto-tit { margin: 0; }
 .home-contacto .btn-wrap { margin: clamp(26px, 3.5vw, 36px) 0 0; }
 .home-contacto .btn { margin-top: 0; }
+
+:root { color-scheme: light only; }
+html, body { color-scheme: light only; background-color: #F6F3ED; }
