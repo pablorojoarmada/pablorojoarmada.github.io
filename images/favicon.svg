@@ -2,9 +2,11 @@
 <rect x="83.5" y="95" width="833" height="833" fill="#FFFFFF"/>
 <!-- Calm vermilion sunset over right deck -->
   <path d="M 498 466 A 136 136 0 0 1 770 466 Z" fill="#BC3A2C"/>
-  <!-- Refined stepped camera contour (stroke 42, deeper camera-body walls) -->
+  <!-- Shutter-release cap optically centered above viewfinder window (cx=313) -->
+  <rect x="271" y="387" width="84" height="24" rx="5" fill="#141413"/>
+  <!-- Stepped camera contour (open bottom, no base bar) -->
   <path d="M 196 672 L 196 472 C 196 460, 206 450, 218 450 L 398 450 L 448 518 L 782 518 C 794 518, 804 528, 804 540 L 804 672"
         fill="none" stroke="#141413" stroke-width="42" stroke-linecap="square" stroke-linejoin="miter"/>
-  <!-- Single crisp rangefinder optical viewfinder window inside raised left shoulder -->
+  <!-- Rangefinder optical viewfinder window inside raised left shoulder (cx=313) -->
   <rect x="264" y="514" width="98" height="58" rx="9" fill="#141413"/>
 </svg>
