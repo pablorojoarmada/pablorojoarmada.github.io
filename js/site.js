@@ -65,7 +65,7 @@
 
   function galleryLinks() {
     var scope = document.querySelector(".cat-block.is-active") || document;
-    return Array.prototype.slice.call(scope.querySelectorAll(".gallery a"));
+    return Array.prototype.slice.call(scope.querySelectorAll(".gallery a, .plate a"));
   }
 
   var lb = document.querySelector(".lightbox");
@@ -97,7 +97,7 @@
   }
 
   document.addEventListener("click", function (e) {
-    var a = e.target.closest(".gallery a");
+    var a = e.target.closest(".gallery a, .plate a");
     if (!a) return;
     var list = galleryLinks();
     var i = list.indexOf(a);

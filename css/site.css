@@ -2331,3 +2331,97 @@ html { font-synthesis: none; }
   .site-footer .footer-brand-rule { width: 128px; margin: 9px auto 8px; }
   .site-footer .footer-brand-sub { font-size: 9px; letter-spacing: 0.38em; text-indent: 0.38em; }
 }
+
+/* ═══ Portada: scroll editorial vertical con las fotos intercaladas entre los textos ═══ */
+.intro-ed {
+  padding: clamp(40px, 6vh, 72px) var(--gutter) 0;
+  text-align: center;
+}
+.intro-ed .hero-ed-name { margin-top: 0; }
+.scroll-ed {
+  max-width: calc(920px + 2 * var(--gutter));
+  margin: 0 auto;
+  padding: clamp(36px, 5vh, 64px) var(--gutter) 0;
+}
+.scroll-ed .plate { margin: 0; }
+.scroll-ed .plate a { display: block; cursor: zoom-in; }
+.scroll-ed .plate img { display: block; width: 100%; height: auto; }
+.plate-1 a { width: fit-content; margin: 0 auto; }
+.plate-1 img {
+  width: auto !important;
+  max-width: 100%;
+  max-height: min(76vh, 780px);
+  margin: 0 auto;
+}
+.plate-2 { width: 100%; max-width: 680px; margin: clamp(64px, 9vh, 112px) auto 0 !important; }
+.scroll-ed-mid { padding-top: clamp(64px, 9vh, 112px); }
+.diptych {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 2.4vw, 32px);
+  align-items: start;
+  max-width: 920px;
+  margin: 0 auto;
+}
+.plate-5 { max-width: 920px; margin: clamp(64px, 9vh, 112px) auto 0 !important; }
+.scroll-ed-end { padding-top: clamp(96px, 13vh, 150px); }
+.plate-6 { width: 100%; max-width: 720px; margin: 0 auto !important; }
+
+/* Bandas de texto sobre superficie cálida, a sangre */
+body.home-ed .sobre-breve {
+  margin-top: clamp(64px, 9vh, 112px);
+  padding: clamp(56px, 8vh, 96px) var(--gutter);
+  background: var(--surface);
+  border-top: 0;
+  max-width: none;
+}
+body.home-ed .sobre-breve-body { max-width: 760px; margin: 0 auto; text-align: center; }
+body.home-ed .sobre-breve .link-arrow { justify-self: center; margin-top: 12px; }
+body.home-ed .serv-strip {
+  margin-top: clamp(64px, 9vh, 112px);
+  padding: clamp(56px, 8vh, 96px) var(--gutter);
+  background: var(--surface);
+  border-top: 0;
+  max-width: none;
+}
+body.home-ed .serv-strip .sec-head,
+body.home-ed .serv-strip-grid {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Única fila de llamada a la acción, antes del pie */
+.scroll-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px 36px;
+  padding: clamp(48px, 7vh, 80px) var(--gutter) clamp(8px, 2vh, 20px);
+}
+.scroll-cta .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 14px 32px;
+}
+
+@media (max-width: 760px) {
+  .intro-ed { padding-top: 26px; }
+  .scroll-ed { padding-top: 30px; }
+  .plate-1 img { width: 100% !important; max-height: none; }
+  .plate-2 { width: 88%; margin-top: 52px !important; }
+  .diptych { gap: 12px; }
+  .scroll-ed-mid { padding-top: 56px; }
+  .plate-5 { margin-top: 56px !important; }
+  body.home-ed .sobre-breve { margin-top: 56px; padding-top: 48px; padding-bottom: 52px; }
+  body.home-ed .sobre-breve-body { text-align: left; }
+  body.home-ed .sobre-breve .link-arrow { justify-self: start; }
+  body.home-ed .serv-strip { margin-top: 56px; padding-top: 48px; padding-bottom: 44px; }
+  .scroll-ed-end { padding-top: 168px; }
+  .plate-6 { width: 84%; }
+  .scroll-cta { padding: 44px var(--gutter) 4px; gap: 22px; }
+  .scroll-cta .btn { min-height: 48px; padding: 13px 28px; }
+}
