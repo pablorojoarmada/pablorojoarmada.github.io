@@ -2271,3 +2271,63 @@ html { font-synthesis: none; }
 }
 .hero-ed-cats .sep-rombo { margin: 0 0.9em; }
 .cat-nav .cat-sep.sep-rombo { padding: 0 6px; opacity: 0.7; }
+
+
+/* Editorial T1 footer signature */
+.site-footer .footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto 22px;
+  color: var(--text, #161514);
+}
+.site-footer .footer-brand-mark {
+  display: block;
+  height: 28px;
+  width: auto;
+  margin: 0 auto 14px;
+  opacity: 0.92;
+}
+.site-footer .footer-brand-name {
+  font-family: "Marcellus", Georgia, serif;
+  font-size: 16px;
+  letter-spacing: 0.22em;
+  text-indent: 0.22em;
+  line-height: 1.2;
+  color: var(--text, #161514);
+  white-space: nowrap;
+}
+.site-footer .footer-brand-rule {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 148px;
+  margin: 10px auto 9px;
+}
+.site-footer .footer-brand-rule span {
+  flex: 1;
+  height: 1px;
+  background: rgba(22, 21, 20, 0.28);
+}
+.site-footer .footer-brand-rule i {
+  display: block;
+  width: 5px;
+  height: 5px;
+  background: var(--text, #161514);
+  transform: rotate(45deg);
+}
+.site-footer .footer-brand-sub {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.42em;
+  text-indent: 0.42em;
+  color: var(--muted, #5E5A54);
+}
+@media (max-width: 600px) {
+  .site-footer .footer-brand-mark { height: 24px; margin-bottom: 12px; }
+  .site-footer .footer-brand-name { font-size: 14px; letter-spacing: 0.19em; text-indent: 0.19em; }
+  .site-footer .footer-brand-rule { width: 128px; margin: 9px auto 8px; }
+  .site-footer .footer-brand-sub { font-size: 9px; letter-spacing: 0.38em; text-indent: 0.38em; }
+}
