@@ -21,18 +21,45 @@
   }
 
   var catNav = document.querySelector(".cat-nav");
-  var blocks = document.querySelectorAll(".cat-block");
+  var book = document.querySelector(".pb-book");
   var catLinks = catNav ? catNav.querySelectorAll("a[href^='#']") : [];
+  var items = book ? Array.prototype.slice.call(book.querySelectorAll(".pb-item")) : [];
+  var FILTERS = ["todas", "retratos", "eventos", "paisajes"];
+
+  function layoutBook(filter) {
+    // Devuelve las fotos al orden original y las agrupa en láminas sueltas o dípticos.
+    items.forEach(function (it) { book.appendChild(it); });
+    Array.prototype.slice.call(book.querySelectorAll(".pb-row")).forEach(function (r) { book.removeChild(r); });
+    var visible = [];
+    items.forEach(function (it) {
+      var on = filter === "todas" || it.getAttribute("data-cat") === filter;
+      it.hidden = !on;
+      if (on) visible.push(it);
+    });
+    var i = 0;
+    while (i < visible.length) {
+      var it = visible[i];
+      var next = visible[i + 1];
+      var pair = it.getAttribute("data-" + filter) === "par" && next && next.getAttribute("data-" + filter) === "par";
+      var row = document.createElement("div");
+      row.className = "pb-row " + (pair ? "pb-par" : "pb-solo");
+      book.appendChild(row);
+      row.appendChild(it);
+      if (pair) {
+        row.appendChild(next);
+        i += 2;
+      } else {
+        var ar = parseFloat(it.style.getPropertyValue("--ar")) || 1;
+        row.classList.add(ar >= 1 ? "is-wide" : "is-vert");
+        i += 1;
+      }
+    }
+    book.setAttribute("data-filter", filter);
+  }
 
   function showCat(id, updateHash) {
-    var found = false;
-    blocks.forEach(function (b) {
-      var on = b.id === id;
-      if (on) found = true;
-      b.hidden = !on;
-      b.classList.toggle("is-active", on);
-    });
-    if (!found) return false;
+    if (!book || FILTERS.indexOf(id) < 0) return false;
+    layoutBook(id);
     catLinks.forEach(function (a) {
       var on = a.getAttribute("href") === "#" + id;
       if (on) a.setAttribute("aria-current", "true");
@@ -45,7 +72,7 @@
     return true;
   }
 
-  if (catNav && blocks.length) {
+  if (catNav && book) {
     catNav.addEventListener("click", function (e) {
       var a = e.target.closest("a");
       if (!a || !catNav.contains(a)) return;
@@ -55,15 +82,18 @@
         showCat(href.slice(1), true);
       }
     });
-    var initial = (location.hash || "#retratos").replace("#", "");
-    if (!showCat(initial, false)) showCat("retratos", false);
+    var initial = (location.hash || "#todas").replace("#", "");
+    if (!showCat(initial, false)) showCat("todas", false);
     window.addEventListener("hashchange", function () {
-      var id = (location.hash || "#retratos").replace("#", "");
-      if (!showCat(id, false)) showCat("retratos", false);
+      var id = (location.hash || "#todas").replace("#", "");
+      if (!showCat(id, false)) showCat("todas", false);
     });
   }
 
   function galleryLinks() {
+    if (book) {
+      return Array.prototype.slice.call(book.querySelectorAll(".pb-item:not([hidden]) a"));
+    }
     var scope = document.querySelector(".cat-block.is-active") || document;
     return Array.prototype.slice.call(scope.querySelectorAll(".gallery a, .plate a"));
   }
@@ -97,7 +127,7 @@
   }
 
   document.addEventListener("click", function (e) {
-    var a = e.target.closest(".gallery a, .plate a");
+    var a = e.target.closest(".gallery a, .plate a, .pb-item a");
     if (!a) return;
     var list = galleryLinks();
     var i = list.indexOf(a);
