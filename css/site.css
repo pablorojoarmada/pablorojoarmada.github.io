@@ -2506,3 +2506,14 @@ body.gal-ed .cat-nav .cat-sep {
   .pb-row.pb-solo.is-vert img { width: 100%; max-height: none; }
   .pb-row.pb-par { gap: 12px; }
 }
+
+/* ═══ Sobre mí: subtítulos coordinados en tamaño y una sola línea en móvil ═══ */
+.sobre-intro-tit,
+.sobre-colab h2 {
+  text-align: left;
+  font-size: clamp(1.05rem, 4.45vw, var(--t-h3));
+  letter-spacing: 0.01em;
+}
+.sobre-intro-tit {
+  white-space: nowrap;
+}
