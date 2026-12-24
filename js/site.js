@@ -72,22 +72,26 @@
     return true;
   }
 
-  if (catNav && book) {
-    catNav.addEventListener("click", function (e) {
-      var a = e.target.closest("a");
-      if (!a || !catNav.contains(a)) return;
-      var href = a.getAttribute("href") || "";
-      if (href.charAt(0) === "#") {
-        e.preventDefault();
-        showCat(href.slice(1), true);
-      }
-    });
-    var initial = (location.hash || "#todas").replace("#", "");
-    if (!showCat(initial, false)) showCat("todas", false);
-    window.addEventListener("hashchange", function () {
-      var id = (location.hash || "#todas").replace("#", "");
-      if (!showCat(id, false)) showCat("todas", false);
-    });
+  if (book) {
+    if (catNav) {
+      catNav.addEventListener("click", function (e) {
+        var a = e.target.closest("a");
+        if (!a || !catNav.contains(a)) return;
+        var href = a.getAttribute("href") || "";
+        if (href.charAt(0) === "#") {
+          e.preventDefault();
+          showCat(href.slice(1), true);
+        }
+      });
+      var initial = (location.hash || "#todas").replace("#", "");
+      if (!showCat(initial, false)) showCat("todas", false);
+      window.addEventListener("hashchange", function () {
+        var id = (location.hash || "#todas").replace("#", "");
+        if (!showCat(id, false)) showCat("todas", false);
+      });
+    } else {
+      layoutBook("todas");
+    }
   }
 
   function galleryLinks() {
