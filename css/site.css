@@ -2428,7 +2428,7 @@ body.home-ed .serv-strip-grid {
 
 /* ═══ Fotografías: libro editorial con láminas sueltas y dípticos, filtro «Todas» por defecto ═══ */
 body.gal-ed .page-wide { max-width: calc(1080px + 2 * var(--gutter, 28px)); padding-top: 64px; }
-body.gal-ed .page-wide h1 { margin-bottom: 14px; }
+body.gal-ed .page-wide h1 { margin-bottom: 44px; }
 body.gal-ed .cat-nav {
   justify-content: center;
   gap: 0 0.1em;
@@ -2498,7 +2498,7 @@ body.gal-ed .cat-nav .cat-sep {
 
 @media (max-width: 760px) {
   body.gal-ed .page-wide { padding-top: 40px; }
-  body.gal-ed .page-wide h1 { margin-bottom: 8px; }
+  body.gal-ed .page-wide h1 { margin-bottom: 28px; }
   body.gal-ed .cat-nav { margin-bottom: 30px; }
   body.gal-ed .cat-nav a { font-size: 13.5px; padding: 8px 8px; letter-spacing: 0.06em; }
   body.gal-ed .cat-nav .cat-sep { padding: 0 2px; }
